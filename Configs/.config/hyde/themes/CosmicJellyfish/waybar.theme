@@ -1,0 +1,9 @@
+$HOME/.config/waybar/theme.css|${scrDir}/wbarconfgen.sh
+/* Cosmic Jellyfish Theme - Custom Colors */
+@define-color bar-bg rgba(20, 30, 40, 0.85);
+@define-color main-bg #14181e;
+@define-color main-fg #e0e5eb;
+@define-color wb-act-bg #00d9ff;
+@define-color wb-act-fg #0a0e14;
+@define-color wb-hvr-bg #ff006e;
+@define-color wb-hvr-fg #0a0e14;
